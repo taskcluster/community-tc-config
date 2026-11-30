@@ -106,6 +106,7 @@ bugbug:
     # all repos
     - grant:
         - queue:create-task:highest:proj-bugbug/*
+        - queue:create-task:project:bugbug
         - queue:route:statuses
         - queue:route:checks
       to:
@@ -115,6 +116,7 @@ bugbug:
     - grant:
         - queue:scheduler-id:-
         - queue:create-task:highest:proj-bugbug/*
+        - queue:create-task:project:bugbug
       to: hook-id:project-bugbug/*
 
     # bugbug
