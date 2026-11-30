@@ -119,6 +119,11 @@ bugbug:
         - queue:create-task:project:bugbug
       to: hook-id:project-bugbug/*
 
+    # admins copying bugbug's tasks, e.g. in the Taskcluster UI
+    - grant:
+        - queue:create-task:project:bugbug
+      to: project-admin:bugbug
+
     # bugbug
     - grant:
         - docker-worker:cache:bugbug-*
