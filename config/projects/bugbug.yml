@@ -106,6 +106,7 @@ bugbug:
     # all repos
     - grant:
         - queue:create-task:highest:proj-bugbug/*
+        - queue:create-task:project:bugbug
         - queue:route:statuses
         - queue:route:checks
       to:
@@ -115,7 +116,13 @@ bugbug:
     - grant:
         - queue:scheduler-id:-
         - queue:create-task:highest:proj-bugbug/*
+        - queue:create-task:project:bugbug
       to: hook-id:project-bugbug/*
+
+    # admins copying bugbug's tasks, e.g. in the Taskcluster UI
+    - grant:
+        - queue:create-task:project:bugbug
+      to: project-admin:bugbug
 
     # bugbug
     - grant:
