@@ -37,9 +37,11 @@ if [ "${btm_size}" -ge "${BTM_MAX_BYTES}" ]; then
   log "Finished resetting BTM database."
 fi
 
-if ! [ -f /etc/generic-worker/ed25519_key ]; then
-  log "Creating the signing key..."
-  /usr/local/bin/generic-worker new-ed25519-keypair --file /etc/generic-worker/ed25519_key
+# setup.sh creates the signing key, once: never create or fix it here
+log "Checking /etc/generic-worker and the signing key..."
+if ! /usr/local/bin/check-signing-key.sh 2>&1; then
+  log "Not starting the worker: /etc/generic-worker or its signing key isn't as expected (see above)"
+  exit 1
 fi
 
 log "Changing to home directory..."
