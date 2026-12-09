@@ -45,7 +45,9 @@ A worker's setup has three parts:
    [mac_known_hosts](../../imagesets/mac_known_hosts)
    (`ssh-keyscan -t ed25519 <host>`).
 3. Run `sudo bash setup.sh` on it, with its `staticSecret` (from its worker
-   pool's definition).
+   pool's definition). It also creates the worker's signing key, only readable
+   by root. This is the only place that creates it: if it is ever missing, the
+   worker doesn't start, and nothing recreates it.
 4. Add it to `MAC_HOSTS` in [run.sh](../../imagesets/container/run.sh), and run
    `imagesets/imageset.sh prod`, which does the rest (below).
 
@@ -66,6 +68,8 @@ at a time.
   `.metadata_never_index`), and the Apple Neural Engine daemon (`aned`) off.
 - The firewall on, and `/var/log/genericworker` readable.
 - Checks what relops provide (above), and warns about anything missing.
+- Last, runs `check-signing-key.sh`, and fails if it does, so that a worker
+  that wouldn't start isn't updated.
 
 ### [authorized_keys](authorized_keys)
 The ssh keys of the `administrator` account: relops', for support, and TCEng's.
@@ -124,10 +128,17 @@ Run at every boot, before starting the worker:
   and the Spotlight index, which otherwise grow from transient task users.
 - Resets the Background Task Management database if it exceeds 2.5 MiB (see
   [#983](https://github.com/taskcluster/community-tc-config/issues/983)).
-- Creates the worker's signing key, if it doesn't have one yet.
+- Runs `check-signing-key.sh`, and doesn't start the worker (exiting with an
+  error, logged in `stdout.log`) if it fails.
 - Starts the worker with `start-worker` and `runner.yml`. generic-worker
   creates a new user for each task, logs it in, and installs its own
   LaunchAgent for it.
+
+### [check-signing-key.sh](check-signing-key.sh)
+Checks that `/etc/generic-worker` is a directory owned by `root:wheel` that
+only root can write to, and that the signing key in it is a regular file,
+owned by root, with mode 0600. It reports every problem and exits with an
+error, but never fixes anything or creates the key.
 
 ### [runner.yml](runner.yml)
 The worker's configuration, installed as `/etc/generic-worker/runner.yml`.
