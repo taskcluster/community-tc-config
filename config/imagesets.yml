@@ -47,26 +47,6 @@
 generic-worker:
   workerImplementation: generic-worker
   # (this is intended for use with static workers)
-generic-worker-freebsd:
-  workerImplementation: generic-worker
-  workerConfig:
-    genericWorker:
-      config:
-        ed25519SigningKeyLocation: /etc/generic-worker/ed25519_key
-        enableInteractive: true
-        idleTimeoutSecs: 15
-        shutdownMachineOnIdle: true
-        shutdownMachineOnInternalError: true
-        workerTypeMetadata:
-          machine-setup:
-            maintainer: taskcluster-notifications+workers@mozilla.com
-            script: https://github.com/taskcluster/community-tc-config/blob/ce90750aa55ab27f6111040925ebe820ec939ff0/imagesets/generic-worker-freebsd/bootstrap.sh
-  aws:
-    amis:
-      us-west-1: ami-03ab357e5bc4fde14
-      us-west-2: ami-0aec17d43bf888035
-      us-east-1: ami-05904e574e7a66fa8
-      us-east-2: ami-090ed2386963df7bf
 generic-worker-ubuntu-24-04:
   workerImplementation: generic-worker
   workerConfig:
