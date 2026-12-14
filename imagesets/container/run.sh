@@ -126,6 +126,7 @@ MAC_FILES=(
   install-macos-updates.sh:/var/root/install-macos-updates.sh:755
   worker.sh:/var/root/worker.sh:755
   run-generic-worker.sh:/usr/local/bin/run-generic-worker.sh:755
+  check-signing-key.sh:/usr/local/bin/check-signing-key.sh:755
   com.mozilla.genericworker.plist:/Library/LaunchDaemons/com.mozilla.genericworker.plist:644
   runner.yml:/etc/generic-worker/runner.yml:600
   authorized_keys:/Users/administrator/.ssh/authorized_keys:600:administrator

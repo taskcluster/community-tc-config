@@ -58,3 +58,7 @@ check "the admin group doesn't have passwordless sudo" grep -q '^%admin[[:space:
 check "Xcode's licence isn't accepted" xcodebuild -license check
 check "the Mac isn't enrolled in relops' MDM" sh -c 'profiles status -type enrollment | grep -q "MDM enrollment: Yes"'
 check "the Skip Setup Assistant profile isn't installed" sh -c 'profiles show -type configuration | grep -q "Skip Setup Assistant"'
+
+# Last, after the warnings above. As at boot (run-generic-worker.sh), so that a
+# worker that wouldn't start isn't updated.
+/usr/local/bin/check-signing-key.sh

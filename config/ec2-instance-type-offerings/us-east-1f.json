@@ -636,6 +636,7 @@
     "m8in.xlarge",
     "p5.48xlarge",
     "p5.4xlarge",
+    "p5e.48xlarge",
     "r4.16xlarge",
     "r4.2xlarge",
     "r4.4xlarge",
