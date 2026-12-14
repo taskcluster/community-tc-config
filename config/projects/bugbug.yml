@@ -119,6 +119,11 @@ bugbug:
         - queue:create-task:project:bugbug
       to: hook-id:project-bugbug/*
 
+    # re-running tasks from GitHub (e.g. the "Re-run" button on checks)
+    - grant:
+        - queue:rerun-task-in-project:bugbug
+      to: repo:github.com/mozilla/ai-dev:rerun
+
     # admins copying bugbug's tasks, e.g. in the Taskcluster UI
     - grant:
         - queue:create-task:project:bugbug
