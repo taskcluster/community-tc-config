@@ -97,6 +97,8 @@ if [ -n "${uid}" ] && ! stop-service "gui/${uid}/com.mozilla.genericworker.launc
   exit 1
 fi
 rm -f current-task-user.json next-task-user.json tasks-resolved-count.txt directory-caches.json file-caches.json
+# Where cachesDir and downloadsDir used to be
+rm -rf /Library/Caches/generic-worker
 cd /usr/local/bin
 for binary in ${BINARIES}; do
   mv -f "${binary}.new" "${binary}"
