@@ -10,7 +10,6 @@ relman:
     - github.com/mozilla/code-review:*
     - github.com/mozilla/rust-code-analysis:*
     - github.com/mozilla/dump_syms:*
-    - github.com/mozilla/libmozevent:*
     - github.com/mozilla/rust-parsepatch:*
     - github.com/mozilla/pyo3-parsepatch:*
     - github.com/mozilla/libmozdata:*
@@ -149,7 +148,6 @@ relman:
     dump_syms/deploy: true
     microannotate/deploy: true
     taskboot/deploy: true
-    libmozevent/deploy: true
     libmozdata/deploy: true
     rust-code-analysis/deploy: true
     rust-parsepatch/deploy: true
@@ -177,7 +175,6 @@ relman:
         - repo:github.com/mozilla/pyo3-parsepatch:*
         - repo:github.com/mozilla/bugzilla-dashboard-backend:*
         - repo:github.com/mozilla/dump_syms:*
-        - repo:github.com/mozilla/libmozevent:*
         - repo:github.com/mozilla/libmozdata:*
         - repo:github.com/mozilla/bugbot:*
         - repo:github.com/mozilla/coverage-crawler:*
@@ -408,11 +405,6 @@ relman:
     # micoannotate
     - grant: secrets:get:project/relman/microannotate/deploy
       to: repo:github.com/mozilla/microannotate:tag:*
-
-    # libmozevent
-    - grant: secrets:get:project/relman/libmozevent/deploy
-      to:
-        - repo:github.com/mozilla/libmozevent:tag:*
 
     # libmozdata
     - grant: secrets:get:project/relman/libmozdata/deploy
