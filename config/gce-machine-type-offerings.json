@@ -4272,11 +4272,23 @@
     "zone": "asia-east1-b"
   },
   {
+    "name": "c4-standard-144-lssd",
+    "zone": "asia-east1-b"
+  },
+  {
     "name": "c4-standard-16",
     "zone": "asia-east1-b"
   },
   {
+    "name": "c4-standard-16-lssd",
+    "zone": "asia-east1-b"
+  },
+  {
     "name": "c4-standard-192",
+    "zone": "asia-east1-b"
+  },
+  {
+    "name": "c4-standard-192-lssd",
     "zone": "asia-east1-b"
   },
   {
@@ -4288,7 +4300,15 @@
     "zone": "asia-east1-b"
   },
   {
+    "name": "c4-standard-24-lssd",
+    "zone": "asia-east1-b"
+  },
+  {
     "name": "c4-standard-288",
+    "zone": "asia-east1-b"
+  },
+  {
+    "name": "c4-standard-288-lssd",
     "zone": "asia-east1-b"
   },
   {
@@ -4296,7 +4316,15 @@
     "zone": "asia-east1-b"
   },
   {
+    "name": "c4-standard-32-lssd",
+    "zone": "asia-east1-b"
+  },
+  {
     "name": "c4-standard-4",
+    "zone": "asia-east1-b"
+  },
+  {
+    "name": "c4-standard-4-lssd",
     "zone": "asia-east1-b"
   },
   {
@@ -4304,11 +4332,23 @@
     "zone": "asia-east1-b"
   },
   {
+    "name": "c4-standard-48-lssd",
+    "zone": "asia-east1-b"
+  },
+  {
     "name": "c4-standard-8",
     "zone": "asia-east1-b"
   },
   {
+    "name": "c4-standard-8-lssd",
+    "zone": "asia-east1-b"
+  },
+  {
     "name": "c4-standard-96",
+    "zone": "asia-east1-b"
+  },
+  {
+    "name": "c4-standard-96-lssd",
     "zone": "asia-east1-b"
   },
   {
@@ -4473,6 +4513,46 @@
   },
   {
     "name": "c4a-standard-8-lssd",
+    "zone": "asia-east1-b"
+  },
+  {
+    "name": "c4d-highmem-16",
+    "zone": "asia-east1-b"
+  },
+  {
+    "name": "c4d-highmem-192",
+    "zone": "asia-east1-b"
+  },
+  {
+    "name": "c4d-highmem-2",
+    "zone": "asia-east1-b"
+  },
+  {
+    "name": "c4d-highmem-32",
+    "zone": "asia-east1-b"
+  },
+  {
+    "name": "c4d-highmem-384",
+    "zone": "asia-east1-b"
+  },
+  {
+    "name": "c4d-highmem-4",
+    "zone": "asia-east1-b"
+  },
+  {
+    "name": "c4d-highmem-48",
+    "zone": "asia-east1-b"
+  },
+  {
+    "name": "c4d-highmem-64",
+    "zone": "asia-east1-b"
+  },
+  {
+    "name": "c4d-highmem-8",
+    "zone": "asia-east1-b"
+  },
+  {
+    "name": "c4d-highmem-96",
     "zone": "asia-east1-b"
   },
   {
@@ -8892,6 +8972,10 @@
     "zone": "asia-northeast1-a"
   },
   {
+    "name": "c4a-standard-16-lssd",
+    "zone": "asia-northeast1-a"
+  },
+  {
     "name": "c4a-standard-2",
     "zone": "asia-northeast1-a"
   },
@@ -8900,7 +8984,15 @@
     "zone": "asia-northeast1-a"
   },
   {
+    "name": "c4a-standard-32-lssd",
+    "zone": "asia-northeast1-a"
+  },
+  {
     "name": "c4a-standard-4",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "c4a-standard-4-lssd",
     "zone": "asia-northeast1-a"
   },
   {
@@ -8908,7 +9000,15 @@
     "zone": "asia-northeast1-a"
   },
   {
+    "name": "c4a-standard-48-lssd",
+    "zone": "asia-northeast1-a"
+  },
+  {
     "name": "c4a-standard-64",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "c4a-standard-64-lssd",
     "zone": "asia-northeast1-a"
   },
   {
@@ -8916,7 +9016,15 @@
     "zone": "asia-northeast1-a"
   },
   {
+    "name": "c4a-standard-72-lssd",
+    "zone": "asia-northeast1-a"
+  },
+  {
     "name": "c4a-standard-8",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "c4a-standard-8-lssd",
     "zone": "asia-northeast1-a"
   },
   {
@@ -9525,6 +9633,102 @@
   },
   {
     "name": "n4-standard-80",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-highcpu-1",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-highcpu-16",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-highcpu-2",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-highcpu-32",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-highcpu-4",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-highcpu-48",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-highcpu-64",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-highcpu-8",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-highmem-1",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-highmem-16",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-highmem-2",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-highmem-32",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-highmem-4",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-highmem-48",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-highmem-64",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-highmem-8",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-standard-1",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-standard-16",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-standard-2",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-standard-32",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-standard-4",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-standard-48",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-standard-64",
+    "zone": "asia-northeast1-a"
+  },
+  {
+    "name": "n4a-standard-8",
     "zone": "asia-northeast1-a"
   },
   {
@@ -19468,23 +19672,11 @@
     "zone": "asia-south1-b"
   },
   {
-    "name": "c4-highmem-144-lssd",
-    "zone": "asia-south1-b"
-  },
-  {
     "name": "c4-highmem-16",
     "zone": "asia-south1-b"
   },
   {
-    "name": "c4-highmem-16-lssd",
-    "zone": "asia-south1-b"
-  },
-  {
     "name": "c4-highmem-192",
-    "zone": "asia-south1-b"
-  },
-  {
-    "name": "c4-highmem-192-lssd",
     "zone": "asia-south1-b"
   },
   {
@@ -19496,19 +19688,7 @@
     "zone": "asia-south1-b"
   },
   {
-    "name": "c4-highmem-24-lssd",
-    "zone": "asia-south1-b"
-  },
-  {
     "name": "c4-highmem-288",
-    "zone": "asia-south1-b"
-  },
-  {
-    "name": "c4-highmem-288-lssd",
-    "zone": "asia-south1-b"
-  },
-  {
-    "name": "c4-highmem-288-metal",
     "zone": "asia-south1-b"
   },
   {
@@ -19516,15 +19696,7 @@
     "zone": "asia-south1-b"
   },
   {
-    "name": "c4-highmem-32-lssd",
-    "zone": "asia-south1-b"
-  },
-  {
     "name": "c4-highmem-4",
-    "zone": "asia-south1-b"
-  },
-  {
-    "name": "c4-highmem-4-lssd",
     "zone": "asia-south1-b"
   },
   {
@@ -19532,15 +19704,7 @@
     "zone": "asia-south1-b"
   },
   {
-    "name": "c4-highmem-48-lssd",
-    "zone": "asia-south1-b"
-  },
-  {
     "name": "c4-highmem-8",
-    "zone": "asia-south1-b"
-  },
-  {
-    "name": "c4-highmem-8-lssd",
     "zone": "asia-south1-b"
   },
   {
@@ -19548,15 +19712,7 @@
     "zone": "asia-south1-b"
   },
   {
-    "name": "c4-highmem-96-lssd",
-    "zone": "asia-south1-b"
-  },
-  {
     "name": "c4-standard-144",
-    "zone": "asia-south1-b"
-  },
-  {
-    "name": "c4-standard-144-lssd",
     "zone": "asia-south1-b"
   },
   {
@@ -19564,15 +19720,7 @@
     "zone": "asia-south1-b"
   },
   {
-    "name": "c4-standard-16-lssd",
-    "zone": "asia-south1-b"
-  },
-  {
     "name": "c4-standard-192",
-    "zone": "asia-south1-b"
-  },
-  {
-    "name": "c4-standard-192-lssd",
     "zone": "asia-south1-b"
   },
   {
@@ -19584,15 +19732,7 @@
     "zone": "asia-south1-b"
   },
   {
-    "name": "c4-standard-24-lssd",
-    "zone": "asia-south1-b"
-  },
-  {
     "name": "c4-standard-288",
-    "zone": "asia-south1-b"
-  },
-  {
-    "name": "c4-standard-288-lssd",
     "zone": "asia-south1-b"
   },
   {
@@ -19600,15 +19740,7 @@
     "zone": "asia-south1-b"
   },
   {
-    "name": "c4-standard-32-lssd",
-    "zone": "asia-south1-b"
-  },
-  {
     "name": "c4-standard-4",
-    "zone": "asia-south1-b"
-  },
-  {
-    "name": "c4-standard-4-lssd",
     "zone": "asia-south1-b"
   },
   {
@@ -19616,23 +19748,11 @@
     "zone": "asia-south1-b"
   },
   {
-    "name": "c4-standard-48-lssd",
-    "zone": "asia-south1-b"
-  },
-  {
     "name": "c4-standard-8",
     "zone": "asia-south1-b"
   },
   {
-    "name": "c4-standard-8-lssd",
-    "zone": "asia-south1-b"
-  },
-  {
     "name": "c4-standard-96",
-    "zone": "asia-south1-b"
-  },
-  {
-    "name": "c4-standard-96-lssd",
     "zone": "asia-south1-b"
   },
   {
@@ -77072,6 +77192,14 @@
     "zone": "europe-west4-c"
   },
   {
+    "name": "c4-highmem-288-lssd-metal",
+    "zone": "europe-west4-c"
+  },
+  {
+    "name": "c4-highmem-288-metal",
+    "zone": "europe-west4-c"
+  },
+  {
     "name": "c4-highmem-32",
     "zone": "europe-west4-c"
   },
@@ -88120,6 +88248,14 @@
     "zone": "me-central2-b"
   },
   {
+    "name": "c3-highmem-176",
+    "zone": "me-central2-b"
+  },
+  {
+    "name": "c3-highmem-22",
+    "zone": "me-central2-b"
+  },
+  {
     "name": "c3-standard-176-lssd",
     "zone": "me-central2-b"
   },
@@ -95357,6 +95493,102 @@
   },
   {
     "name": "n2d-standard-96",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-highcpu-16",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-highcpu-2",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-highcpu-32",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-highcpu-4",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-highcpu-48",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-highcpu-64",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-highcpu-8",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-highcpu-80",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-highmem-16",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-highmem-2",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-highmem-32",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-highmem-4",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-highmem-48",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-highmem-64",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-highmem-8",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-highmem-80",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-standard-16",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-standard-2",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-standard-32",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-standard-4",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-standard-48",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-standard-64",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-standard-8",
+    "zone": "northamerica-northeast1-c"
+  },
+  {
+    "name": "n4-standard-80",
     "zone": "northamerica-northeast1-c"
   },
   {
@@ -103240,10 +103472,6 @@
     "zone": "southamerica-east1-c"
   },
   {
-    "name": "m4-ultramem-224",
-    "zone": "southamerica-east1-c"
-  },
-  {
     "name": "m4-ultramem-56",
     "zone": "southamerica-east1-c"
   },
@@ -103289,10 +103517,6 @@
   },
   {
     "name": "m4n-ultramem-112",
-    "zone": "southamerica-east1-c"
-  },
-  {
-    "name": "m4n-ultramem-224",
     "zone": "southamerica-east1-c"
   },
   {
@@ -140908,23 +141132,11 @@
     "zone": "us-west2-a"
   },
   {
-    "name": "c4-highmem-144-lssd",
-    "zone": "us-west2-a"
-  },
-  {
     "name": "c4-highmem-16",
     "zone": "us-west2-a"
   },
   {
-    "name": "c4-highmem-16-lssd",
-    "zone": "us-west2-a"
-  },
-  {
     "name": "c4-highmem-192",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4-highmem-192-lssd",
     "zone": "us-west2-a"
   },
   {
@@ -140936,15 +141148,7 @@
     "zone": "us-west2-a"
   },
   {
-    "name": "c4-highmem-24-lssd",
-    "zone": "us-west2-a"
-  },
-  {
     "name": "c4-highmem-288",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4-highmem-288-lssd",
     "zone": "us-west2-a"
   },
   {
@@ -140952,15 +141156,7 @@
     "zone": "us-west2-a"
   },
   {
-    "name": "c4-highmem-32-lssd",
-    "zone": "us-west2-a"
-  },
-  {
     "name": "c4-highmem-4",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4-highmem-4-lssd",
     "zone": "us-west2-a"
   },
   {
@@ -140968,15 +141164,7 @@
     "zone": "us-west2-a"
   },
   {
-    "name": "c4-highmem-48-lssd",
-    "zone": "us-west2-a"
-  },
-  {
     "name": "c4-highmem-8",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4-highmem-8-lssd",
     "zone": "us-west2-a"
   },
   {
@@ -140984,15 +141172,7 @@
     "zone": "us-west2-a"
   },
   {
-    "name": "c4-highmem-96-lssd",
-    "zone": "us-west2-a"
-  },
-  {
     "name": "c4-standard-144",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4-standard-144-lssd",
     "zone": "us-west2-a"
   },
   {
@@ -141000,15 +141180,7 @@
     "zone": "us-west2-a"
   },
   {
-    "name": "c4-standard-16-lssd",
-    "zone": "us-west2-a"
-  },
-  {
     "name": "c4-standard-192",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4-standard-192-lssd",
     "zone": "us-west2-a"
   },
   {
@@ -141020,15 +141192,7 @@
     "zone": "us-west2-a"
   },
   {
-    "name": "c4-standard-24-lssd",
-    "zone": "us-west2-a"
-  },
-  {
     "name": "c4-standard-288",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4-standard-288-lssd",
     "zone": "us-west2-a"
   },
   {
@@ -141036,15 +141200,7 @@
     "zone": "us-west2-a"
   },
   {
-    "name": "c4-standard-32-lssd",
-    "zone": "us-west2-a"
-  },
-  {
     "name": "c4-standard-4",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4-standard-4-lssd",
     "zone": "us-west2-a"
   },
   {
@@ -141052,23 +141208,11 @@
     "zone": "us-west2-a"
   },
   {
-    "name": "c4-standard-48-lssd",
-    "zone": "us-west2-a"
-  },
-  {
     "name": "c4-standard-8",
     "zone": "us-west2-a"
   },
   {
-    "name": "c4-standard-8-lssd",
-    "zone": "us-west2-a"
-  },
-  {
     "name": "c4-standard-96",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4-standard-96-lssd",
     "zone": "us-west2-a"
   },
   {
@@ -141233,190 +141377,6 @@
   },
   {
     "name": "c4a-standard-8-lssd",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highcpu-16",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highcpu-192",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highcpu-2",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highcpu-32",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highcpu-384",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highcpu-4",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highcpu-48",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highcpu-64",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highcpu-8",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highcpu-96",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highmem-16",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highmem-16-lssd",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highmem-192",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highmem-192-lssd",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highmem-2",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highmem-32",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highmem-32-lssd",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highmem-384",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highmem-384-lssd",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highmem-4",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highmem-48",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highmem-48-lssd",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highmem-64",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highmem-64-lssd",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highmem-8",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highmem-8-lssd",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highmem-96",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-highmem-96-lssd",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-standard-16",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-standard-16-lssd",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-standard-192",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-standard-192-lssd",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-standard-2",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-standard-32",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-standard-32-lssd",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-standard-384",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-standard-384-lssd",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-standard-4",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-standard-48",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-standard-48-lssd",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-standard-64",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-standard-64-lssd",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-standard-8",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-standard-8-lssd",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-standard-96",
-    "zone": "us-west2-a"
-  },
-  {
-    "name": "c4d-standard-96-lssd",
     "zone": "us-west2-a"
   },
   {
@@ -142373,46 +142333,6 @@
   },
   {
     "name": "c4a-standard-8-lssd",
-    "zone": "us-west2-b"
-  },
-  {
-    "name": "c4d-highcpu-16",
-    "zone": "us-west2-b"
-  },
-  {
-    "name": "c4d-highcpu-192",
-    "zone": "us-west2-b"
-  },
-  {
-    "name": "c4d-highcpu-2",
-    "zone": "us-west2-b"
-  },
-  {
-    "name": "c4d-highcpu-32",
-    "zone": "us-west2-b"
-  },
-  {
-    "name": "c4d-highcpu-384",
-    "zone": "us-west2-b"
-  },
-  {
-    "name": "c4d-highcpu-4",
-    "zone": "us-west2-b"
-  },
-  {
-    "name": "c4d-highcpu-48",
-    "zone": "us-west2-b"
-  },
-  {
-    "name": "c4d-highcpu-64",
-    "zone": "us-west2-b"
-  },
-  {
-    "name": "c4d-highcpu-8",
-    "zone": "us-west2-b"
-  },
-  {
-    "name": "c4d-highcpu-96",
     "zone": "us-west2-b"
   },
   {
