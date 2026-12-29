@@ -128,6 +128,8 @@ Run at every boot, before starting the worker:
   and the Spotlight index, which otherwise grow from transient task users.
 - Resets the Background Task Management database if it exceeds 2.5 MiB (see
   [#983](https://github.com/taskcluster/community-tc-config/issues/983)).
+- Deletes the wallpaper images of deleted users in `/private/var/db/Wallpapers`
+  (see [#1088](https://github.com/taskcluster/community-tc-config/issues/1088)).
 - Runs `check-signing-key.sh`, and doesn't start the worker (exiting with an
   error, logged in `stdout.log`) if it fails.
 - Starts the worker with `start-worker` and `runner.yml`. generic-worker

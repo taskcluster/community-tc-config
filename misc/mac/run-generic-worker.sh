@@ -37,6 +37,25 @@ if [ "${btm_size}" -ge "${BTM_MAX_BYTES}" ]; then
   log "Finished resetting BTM database."
 fi
 
+# Delete the wallpaper images of deleted users, see:
+#   * https://github.com/taskcluster/taskcluster/issues/9750
+#   * https://github.com/taskcluster/community-tc-config/issues/1088
+# macOS keeps an ~8 MB image per user, and never deletes it. With a new user per
+# task these reach many GB, and macOS copies them all to the Preboot volume after
+# a boot, which stalls other disk writes for up to a second at a time.
+WALLPAPERS_DIR=/private/var/db/Wallpapers
+log "Deleting wallpaper images of deleted users..."
+# list the images before the users, so that a user created meanwhile isn't
+# mistaken for a deleted one
+wallpapers="$(ls "${WALLPAPERS_DIR}" | grep -E '^[0-9A-F]{8}(-[0-9A-F]{4}){3}-[0-9A-F]{12}$')"
+if user_guids="$(set -o pipefail; dscl . -list /Users GeneratedUID | awk '{print $2}')" && [ -n "${user_guids}" ]; then
+  orphans="$(echo "${wallpapers}" | grep -vF "${user_guids}")"
+  (cd "${WALLPAPERS_DIR}" && xargs rm -rf) <<< "${orphans}"
+  log "Deleted the wallpaper images of $(grep -c . <<< "${orphans}") deleted users."
+else
+  log "Could not list users, so not deleting any wallpaper images."
+fi
+
 # setup.sh creates the signing key, once: never create or fix it here
 log "Checking /etc/generic-worker and the signing key..."
 if ! /usr/local/bin/check-signing-key.sh 2>&1; then
