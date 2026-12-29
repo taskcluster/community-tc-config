@@ -64,14 +64,14 @@ generic-worker-ubuntu-24-04:
         workerTypeMetadata:
           machine-setup:
             maintainer: taskcluster-notifications+workers@mozilla.com
-            script: https://raw.githubusercontent.com/mozilla-platform-ops/worker-images/cbf18948d0e7b8774ca8df597353c183c531cc30/scripts/linux/tceng/generic-worker-ubuntu-24-04.sh
+            script: https://raw.githubusercontent.com/mozilla-platform-ops/worker-images/bf16278ba9b9fbbe9dfc6dd55396234ddd1dab45/scripts/linux/tceng/generic-worker-ubuntu-24-04.sh
   gcp:
-    image: projects/taskcluster-imaging/global/images/generic-worker-ubuntu-24-04-5e09d7aeefb94d109662
+    image: projects/taskcluster-imaging/global/images/generic-worker-ubuntu-24-04-00d3bb7be18d443aa0b4
   aws:
     amis:
-      eu-west-1: ami-0224bb28b23419296
-      us-east-1: ami-0bb4f866c9651b50a
-      us-west-2: ami-035b89e3125f713ce
+      eu-west-1: ami-05c6ae3b9143b8e66
+      us-east-1: ami-0e6dc6ae4390c541c
+      us-west-2: ami-0aa6a79fa43e3f3c0
 generic-worker-ubuntu-24-04-arm64:
   workerImplementation: generic-worker
   workerConfig:
@@ -89,14 +89,14 @@ generic-worker-ubuntu-24-04-arm64:
         workerTypeMetadata:
           machine-setup:
             maintainer: taskcluster-notifications+workers@mozilla.com
-            script: https://raw.githubusercontent.com/mozilla-platform-ops/worker-images/cbf18948d0e7b8774ca8df597353c183c531cc30/scripts/linux/tceng/generic-worker-ubuntu-24-04.sh
+            script: https://raw.githubusercontent.com/mozilla-platform-ops/worker-images/bf16278ba9b9fbbe9dfc6dd55396234ddd1dab45/scripts/linux/tceng/generic-worker-ubuntu-24-04.sh
   gcp:
-    image: projects/taskcluster-imaging/global/images/generic-worker-ubuntu-24-04-arm64-9497bd7c63db4e2bbbbe
+    image: projects/taskcluster-imaging/global/images/generic-worker-ubuntu-24-04-arm64-1b919ee841354359bfe1
   aws:
     amis:
-      eu-west-1: ami-0bce629e17f404837
-      us-east-1: ami-093cea0a162f53ddf
-      us-west-2: ami-01d47f843571de92b
+      eu-west-1: ami-048376bac224869fc
+      us-east-1: ami-07e95b72630a4fa27
+      us-west-2: ami-0ba4298610dfe7c0f
 generic-worker-ubuntu-24-04-staging:
   workerImplementation: generic-worker
   workerConfig:
@@ -113,14 +113,14 @@ generic-worker-ubuntu-24-04-staging:
         workerTypeMetadata:
           machine-setup:
             maintainer: taskcluster-notifications+workers@mozilla.com
-            script: https://raw.githubusercontent.com/mozilla-platform-ops/worker-images/5120e7708d9683fe0203cae47cbcd991b50b9930/scripts/linux/tceng/generic-worker-ubuntu-24-04-staging.sh
+            script: https://raw.githubusercontent.com/mozilla-platform-ops/worker-images/bf16278ba9b9fbbe9dfc6dd55396234ddd1dab45/scripts/linux/tceng/generic-worker-ubuntu-24-04-staging.sh
   aws:
     amis:
-      eu-west-1: ami-0c23b3ecd33bf592a
-      us-east-1: ami-0790a18762e7daa45
-      us-west-2: ami-023066b0405cdd52c
+      eu-west-1: ami-0e8082cbbe01f002f
+      us-east-1: ami-06c52d05b0cb55c50
+      us-west-2: ami-06acc01d52ec4b7eb
   gcp:
-    image: projects/taskcluster-imaging/global/images/generic-worker-ubuntu-24-04-staging-f9ff62bad2934121b7bb
+    image: projects/taskcluster-imaging/global/images/generic-worker-ubuntu-24-04-staging-95b14c2597be4286a6ed
 generic-worker-ubuntu-24-04-arm64-staging:
   workerImplementation: generic-worker
   workerConfig:
@@ -137,20 +137,20 @@ generic-worker-ubuntu-24-04-arm64-staging:
         workerTypeMetadata:
           machine-setup:
             maintainer: taskcluster-notifications+workers@mozilla.com
-            script: https://raw.githubusercontent.com/mozilla-platform-ops/worker-images/5120e7708d9683fe0203cae47cbcd991b50b9930/scripts/linux/tceng/generic-worker-ubuntu-24-04-staging.sh
+            script: https://raw.githubusercontent.com/mozilla-platform-ops/worker-images/bf16278ba9b9fbbe9dfc6dd55396234ddd1dab45/scripts/linux/tceng/generic-worker-ubuntu-24-04-staging.sh
   gcp:
-    image: projects/taskcluster-imaging/global/images/generic-worker-ubuntu-24-04-arm64-staging-4e1dd33a4aa44a4c8987
+    image: projects/taskcluster-imaging/global/images/generic-worker-ubuntu-24-04-arm64-staging-5b7e95f4b4d14b3d906a
   aws:
     amis:
-      eu-west-1: ami-027f51dd9b87ca59d
-      us-east-1: ami-01c716ccd46364114
-      us-west-2: ami-099c38a35dc3454b4
+      eu-west-1: ami-02a4b2dd5fab43477
+      us-east-1: ami-05b64cc7c1e974076
+      us-west-2: ami-081c42e3a6e5b832e
 generic-worker-win2022:
   workerImplementation: generic-worker
   azure:
     images:
-      centralus: /subscriptions/8a205152-b25a-417f-a676-80465535a6c9/resourceGroups/rg-tc-eng-images/providers/Microsoft.Compute/images/imageset-36b16c1ff46c40a29ade-centralus
-      eastus: /subscriptions/8a205152-b25a-417f-a676-80465535a6c9/resourceGroups/rg-tc-eng-images/providers/Microsoft.Compute/images/imageset-464430380eb84784b188-eastus
+      eastus: /subscriptions/8a205152-b25a-417f-a676-80465535a6c9/resourceGroups/rg-tc-eng-images/providers/Microsoft.Compute/images/imageset-e6a776e4988b4f06b5f5-eastus
+      centralus: /subscriptions/8a205152-b25a-417f-a676-80465535a6c9/resourceGroups/rg-tc-eng-images/providers/Microsoft.Compute/images/imageset-755b576c32124968b059-centralus
   workerConfig:
     genericWorker:
       config:
@@ -163,13 +163,13 @@ generic-worker-win2022:
         workerTypeMetadata:
           machine-setup:
             maintainer: pmoore@mozilla.com
-            script: https://raw.githubusercontent.com/mozilla-platform-ops/worker-images/cbf18948d0e7b8774ca8df597353c183c531cc30/scripts/windows/tceng/generic-worker-win2022.ps1
+            script: https://raw.githubusercontent.com/mozilla-platform-ops/worker-images/bf16278ba9b9fbbe9dfc6dd55396234ddd1dab45/scripts/windows/tceng/generic-worker-win2022.ps1
 generic-worker-win2022-staging:
   workerImplementation: generic-worker
   azure:
     images:
-      eastus: /subscriptions/8a205152-b25a-417f-a676-80465535a6c9/resourceGroups/rg-tc-eng-images/providers/Microsoft.Compute/images/imageset-6eb6fd4be9a54aecb4a0-eastus
-      centralus: /subscriptions/8a205152-b25a-417f-a676-80465535a6c9/resourceGroups/rg-tc-eng-images/providers/Microsoft.Compute/images/imageset-ad0a783fc4e24458af68-centralus
+      centralus: /subscriptions/8a205152-b25a-417f-a676-80465535a6c9/resourceGroups/rg-tc-eng-images/providers/Microsoft.Compute/images/imageset-76445da3c5ef4d048589-centralus
+      eastus: /subscriptions/8a205152-b25a-417f-a676-80465535a6c9/resourceGroups/rg-tc-eng-images/providers/Microsoft.Compute/images/imageset-312c6bf6854347d79f90-eastus
   workerConfig:
     genericWorker:
       config:
@@ -181,14 +181,14 @@ generic-worker-win2022-staging:
         workerTypeMetadata:
           machine-setup:
             maintainer: pmoore@mozilla.com
-            script: https://raw.githubusercontent.com/mozilla-platform-ops/worker-images/5120e7708d9683fe0203cae47cbcd991b50b9930/scripts/windows/tceng/generic-worker-win2022-staging.ps1
+            script: https://raw.githubusercontent.com/mozilla-platform-ops/worker-images/bf16278ba9b9fbbe9dfc6dd55396234ddd1dab45/scripts/windows/tceng/generic-worker-win2022-staging.ps1
 generic-worker-win2022-gpu:
   azure:
     images:
-      eastus2: /subscriptions/8a205152-b25a-417f-a676-80465535a6c9/resourceGroups/rg-tc-eng-images/providers/Microsoft.Compute/images/imageset-90a7db4392c94d74b358-eastus2
-      southcentralus: /subscriptions/8a205152-b25a-417f-a676-80465535a6c9/resourceGroups/rg-tc-eng-images/providers/Microsoft.Compute/images/imageset-53bf25c462e246b8b367-southcentralus
-      eastus: /subscriptions/8a205152-b25a-417f-a676-80465535a6c9/resourceGroups/rg-tc-eng-images/providers/Microsoft.Compute/images/imageset-f81baf12e3714a649a83-eastus
-      westus2: /subscriptions/8a205152-b25a-417f-a676-80465535a6c9/resourceGroups/rg-tc-eng-images/providers/Microsoft.Compute/images/imageset-a76a9d7742cc44f99c31-westus2
+      southcentralus: /subscriptions/8a205152-b25a-417f-a676-80465535a6c9/resourceGroups/rg-tc-eng-images/providers/Microsoft.Compute/images/imageset-562176efa5e5415f90fc-southcentralus
+      eastus2: /subscriptions/8a205152-b25a-417f-a676-80465535a6c9/resourceGroups/rg-tc-eng-images/providers/Microsoft.Compute/images/imageset-feec44f3eee74f10bba9-eastus2
+      eastus: /subscriptions/8a205152-b25a-417f-a676-80465535a6c9/resourceGroups/rg-tc-eng-images/providers/Microsoft.Compute/images/imageset-0adbdcf0a23649fb8926-eastus
+      westus2: /subscriptions/8a205152-b25a-417f-a676-80465535a6c9/resourceGroups/rg-tc-eng-images/providers/Microsoft.Compute/images/imageset-74e1fba27b2047718aaf-westus2
   workerImplementation: generic-worker
   workerConfig:
     genericWorker:
@@ -202,11 +202,11 @@ generic-worker-win2022-gpu:
         workerTypeMetadata:
           machine-setup:
             maintainer: pmoore@mozilla.com
-            script: https://raw.githubusercontent.com/mozilla-platform-ops/worker-images/cbf18948d0e7b8774ca8df597353c183c531cc30/scripts/windows/tceng/generic-worker-win2022.ps1
+            script: https://raw.githubusercontent.com/mozilla-platform-ops/worker-images/bf16278ba9b9fbbe9dfc6dd55396234ddd1dab45/scripts/windows/tceng/generic-worker-win2022.ps1
 generic-worker-win2022-gpu-staging:
   azure:
     images:
-      eastus: /subscriptions/8a205152-b25a-417f-a676-80465535a6c9/resourceGroups/rg-tc-eng-images/providers/Microsoft.Compute/images/imageset-9be0d0a93f34497f8157-eastus
+      eastus: /subscriptions/8a205152-b25a-417f-a676-80465535a6c9/resourceGroups/rg-tc-eng-images/providers/Microsoft.Compute/images/imageset-5c8724912ca84fe2bea9-eastus
   workerImplementation: generic-worker
   workerConfig:
     genericWorker:
@@ -220,4 +220,4 @@ generic-worker-win2022-gpu-staging:
         workerTypeMetadata:
           machine-setup:
             maintainer: pmoore@mozilla.com
-            script: https://raw.githubusercontent.com/mozilla-platform-ops/worker-images/5120e7708d9683fe0203cae47cbcd991b50b9930/scripts/windows/tceng/generic-worker-win2022-staging.ps1
+            script: https://raw.githubusercontent.com/mozilla-platform-ops/worker-images/bf16278ba9b9fbbe9dfc6dd55396234ddd1dab45/scripts/windows/tceng/generic-worker-win2022-staging.ps1
